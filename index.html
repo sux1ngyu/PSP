@@ -209,6 +209,7 @@
             Two benchmarks (AppWorld, SWE-bench Verified with the mini-swe-agent scaffold) and three students (Qwen3-4B, Qwen3-8B, Gemma4-E4B). All methods share the same privileged information and the same rollout budget; the only difference is how the privileged view is consumed. Scores are means over 5 evaluation seeds. The average column is the mean over the eight metrics on AppWorld (TGC, SGC, TGC@5, SGC@5 on test-normal and test-challenge) and over the four on SWE-bench (resolved and pass@5 for both students).
           </p>
         </div>
+        <div class="table-container">
         <table class="table is-striped is-hoverable results-table">
           <thead>
             <tr>
@@ -228,6 +229,7 @@
             <tr><td>SWE-bench Verified, Qwen3-4B / 8B</td><td>resolved</td><td>3.68 / 7.08</td><td class="psp">5.92 / 8.36</td><td>8.35</td><td class="psp">10.57</td><td class="gain">+27%</td></tr>
           </tbody>
         </table>
+        </div>
         <div class="content has-text-justified">
           <p>
             PSP obtains the best average score in every setting and is the only method that consistently outperforms plain GRPO. The margin is largest on the weakest student, where most training groups contain no success and GRPO has nothing to learn from. The full tables with all seven baselines are in the paper.
